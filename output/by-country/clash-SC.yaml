@@ -6,23 +6,46 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - xiaohe
   type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  server: 154.218.15.250
+  port: 2083
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.145.56.78
+  servername: proxy-1cu.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-1cu.pages.dev
 - name: 🇸🇨 SC 02 - xiaohe
   type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  server: 154.211.8.227
+  port: 2087
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.145.56.78
+  servername: proxy-34l.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-34l.pages.dev
 - name: 🇸🇨 SC 03 - xiaohe
+  type: vless
+  server: 188.114.98.112
+  port: 80
+  uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY
+    headers:
+      Host: elenaaaaaaaaaa.cloudns.pro.
+- name: 🇸🇨 SC 04 - xiaohe
   type: vless
   server: 45.145.56.45
   port: 443
@@ -31,7 +54,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.145.56.78
-- name: 🇸🇨 SC 04 - xiaohe
+- name: 🇸🇨 SC 05 - xiaohe
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
+- name: 🇸🇨 SC 06 - xiaohe
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
+- name: 🇸🇨 SC 07 - xiaohe
   type: vless
   server: 45.145.56.45
   port: 443
@@ -49,6 +90,9 @@ proxy-groups:
   - 🇸🇨 SC 02 - xiaohe
   - 🇸🇨 SC 03 - xiaohe
   - 🇸🇨 SC 04 - xiaohe
+  - 🇸🇨 SC 05 - xiaohe
+  - 🇸🇨 SC 06 - xiaohe
+  - 🇸🇨 SC 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -58,5 +102,8 @@ proxy-groups:
   - 🇸🇨 SC 02 - xiaohe
   - 🇸🇨 SC 03 - xiaohe
   - 🇸🇨 SC 04 - xiaohe
+  - 🇸🇨 SC 05 - xiaohe
+  - 🇸🇨 SC 06 - xiaohe
+  - 🇸🇨 SC 07 - xiaohe
 rules:
 - MATCH,PROXIES
